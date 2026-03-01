@@ -9,6 +9,7 @@
     {"name":"oPlatform","order":1,"path":"objects/oPlatform/oPlatform.yy",},
     {"name":"oSolid","order":4,"path":"objects/oSolid/oSolid.yy",},
     {"name":"oSpikes","order":3,"path":"objects/oSpikes/oSpikes.yy",},
+    {"name":"Room2","order":5,"path":"rooms/Room2/Room2.yy",},
     {"name":"Evangeline","order":4,"path":"sprites/Evangeline/Evangeline.yy",},
     {"name":"sFlag","order":1,"path":"sprites/sFlag/sFlag.yy",},
     {"name":"sPlatform","order":2,"path":"sprites/sPlatform/sPlatform.yy",},
