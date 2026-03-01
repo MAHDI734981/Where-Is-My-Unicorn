@@ -2,7 +2,7 @@
   "$GMSprite":"v2",
   "%Name":"sPlayer",
   "bboxMode":0,
-  "bbox_bottom":7,
+  "bbox_bottom":8,
   "bbox_left":4,
   "bbox_right":12,
   "bbox_top":1,
