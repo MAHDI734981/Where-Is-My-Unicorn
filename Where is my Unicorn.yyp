@@ -22,7 +22,6 @@
   },
   "name":"Where is my Unicorn",
   "resources":[
-    {"id":{"name":"oEva","path":"objects/oEva/oEva.yy",},},
     {"id":{"name":"oFlag","path":"objects/oFlag/oFlag.yy",},},
     {"id":{"name":"oPlatform","path":"objects/oPlatform/oPlatform.yy",},},
     {"id":{"name":"oPlayer","path":"objects/oPlayer/oPlayer.yy",},},

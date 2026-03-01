@@ -4,7 +4,6 @@
     {"name":"sprite","order":2,"path":"folders/sprite.yy",},
   ],
   "ResourceOrderSettings":[
-    {"name":"oEva","order":5,"path":"objects/oEva/oEva.yy",},
     {"name":"oFlag","order":2,"path":"objects/oFlag/oFlag.yy",},
     {"name":"oPlatform","order":1,"path":"objects/oPlatform/oPlatform.yy",},
     {"name":"oSolid","order":4,"path":"objects/oSolid/oSolid.yy",},

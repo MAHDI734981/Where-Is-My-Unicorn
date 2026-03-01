@@ -26,3 +26,6 @@ if keyboard_check(vk_right) {
     x_speed = -movement_speed; 
     image_xscale = 1; // reset her sprite so she faces left
 }
+if (place_meeting(x, y, oFlag)) { // if heidi collides with the amulet
+    room_restart() // restart the level
+}
