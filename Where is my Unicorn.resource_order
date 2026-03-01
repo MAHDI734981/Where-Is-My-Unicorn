@@ -6,11 +6,13 @@
   "ResourceOrderSettings":[
     {"name":"oEva","order":5,"path":"objects/oEva/oEva.yy",},
     {"name":"oFlag","order":2,"path":"objects/oFlag/oFlag.yy",},
+    {"name":"oGOO","order":6,"path":"objects/oGOO/oGOO.yy",},
     {"name":"oPlatform","order":1,"path":"objects/oPlatform/oPlatform.yy",},
     {"name":"oSolid","order":4,"path":"objects/oSolid/oSolid.yy",},
     {"name":"oSpikes","order":3,"path":"objects/oSpikes/oSpikes.yy",},
     {"name":"Room2","order":5,"path":"rooms/Room2/Room2.yy",},
     {"name":"Evangeline","order":4,"path":"sprites/Evangeline/Evangeline.yy",},
+    {"name":"goo","order":5,"path":"sprites/goo/goo.yy",},
     {"name":"sFlag","order":1,"path":"sprites/sFlag/sFlag.yy",},
     {"name":"sPlatform","order":2,"path":"sprites/sPlatform/sPlatform.yy",},
     {"name":"sSpikes","order":3,"path":"sprites/sSpikes/sSpikes.yy",},
